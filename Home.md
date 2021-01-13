@@ -1,8 +1,8 @@
 
 | Задача | Готовность |
 | ------ | ------ |
-|[1. Дана переменная-отношение R(A, B, C, D, E, F, G), для которой выполняется множество функциональных зависимостей S={AB–>C, CD–>E, EF–>G, FG–>E, DE–>C, BC–>A}. Будут ли группы атрибутов BDF, ACDF, ABDFG, BDFG потенциальными ключами для R? Ответ пояснить.](https://github.com/Sunshine-ki/BMSTU5_DB/wiki/01)|  ✅ |
-|[2](https://github.com/Sunshine-ki/BMSTU5_DB/wiki/02)| yes |
+|[1](https://github.com/Sunshine-ki/BMSTU5_DB/wiki/01)| no |
+|[2 Дана переменная-отношение R(A, B, C, D, E, F, G), для которой выполняется множество функциональных зависимостей S={AB–>C, CD–>E, EF–>G, FG–>E, DE–>C, BC–>A}. Будут ли группы атрибутов BDF, ACDF, ABDFG, BDFG потенциальными ключами для R? Ответ пояснить.](https://github.com/Sunshine-ki/BMSTU5_DB/wiki/02)|  ✅ |
 |[3](https://github.com/Sunshine-ki/BMSTU5_DB/wiki/03)| no |
 |[4](https://github.com/Sunshine-ki/BMSTU5_DB/wiki/04)| no |
 |[5](https://github.com/Sunshine-ki/BMSTU5_DB/wiki/05)| no |
